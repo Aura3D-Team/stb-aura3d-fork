@@ -12,7 +12,7 @@
 #include "stb_image.h"
 
 #define STB_DEFINE
-#include "deprecated/stb.h"
+#include "stb.h"
 
 static unsigned int fnv1a_hash32(const stbi_uc *bytes, size_t len)
 {
